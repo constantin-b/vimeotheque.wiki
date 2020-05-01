@@ -3,3 +3,21 @@
 All resources get added by using static method `\Vimeotheque\Vimeo_Api\Resource_Objects::register_resource( Resource_Interface )`
 
 A `Resource_Interface` may extend `\Vimeotheque\Vimeo_Api\Resource_Abstract` and **must implement** `\Vimeotheque\Vimeo_Api\Resource_Interface`
+
+## Resource registration
+
+To register a resource, hook to action "init" and use the `\Vimeotheque\Vimeo_Api\Resource_Objects` singleton
+
+`\Vimeotheque\Vimeo_Api\Resource_Objects::instance()->register_resource( new My_Resource() )`
+
+## Defining a new resource
+
+A new resource should extend `\Vimeotheque\Vimeo_Api\Resource_Abstract` for simplicity.
+
+Resource constructor should set various parameters in abstract parent. Following example will use the [Vimeo Showcase](https://developer.vimeo.com/api/reference/showcases#get_showcase_videos) resource.
+
+Note that in constructor you must load the default params, sort options, filtering options and resource name. Additional methods for retrieving the api endpoint ( `get_api_endpoint()` ) and labels can be defined. 
+
+See [Showcase resource](https://github.com/constantin-b/codeflavors-vimeo-video-post-lite/blob/master/includes/libs/vimeo-api/album-resource.class.php) implementation for more details.
+
+
