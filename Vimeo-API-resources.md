@@ -18,6 +18,8 @@ Resource constructor should set various parameters in abstract parent. Following
 
 Note that in constructor you must load the default params, sort options, filtering options and resource name. Additional methods for retrieving the api endpoint ( `get_api_endpoint()` ) and labels can be defined. 
 
+Resource implementation is done in conjunction with definition from Vimeo API; when defining default parameters, sorting options and filtering options you must consult the documentation for the exact names that must be used.
+
 See [Showcase resource](https://github.com/constantin-b/codeflavors-vimeo-video-post-lite/blob/master/includes/libs/vimeo-api/album-resource.class.php) implementation for more details.
 
 
