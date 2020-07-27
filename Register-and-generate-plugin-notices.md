@@ -4,8 +4,4 @@ To register a new notice use class [Notice](https://github.com/constantin-b/code
 
 ### Example
 
-`use Vimeotheque\Admin\Notice\Admin_Notices;`
-
-`use Vimeotheque\Admin\Notice\Notice;`
-
-`Admin_Notices::instance()->register( new Notice( 'the notice message' ) );`
+`\Vimeotheque\Admin\Notice\Admin_Notices::instance()->register( new \Vimeotheque\Admin\Notice\Notice( 'the notice message' ) );`
