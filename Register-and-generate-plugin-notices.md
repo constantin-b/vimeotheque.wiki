@@ -2,7 +2,7 @@ All plugin notices are handled and displayed by class [Admin_Notices](https://gi
 
 To register a new notice use class [Notice](https://github.com/constantin-b/codeflavors-vimeo-video-post-lite/blob/master/includes/libs/admin/notice/notice.class.php)
 
-Example
+### Example
 
 `use Vimeotheque\Admin\Notice\Admin_Notices;`
 
