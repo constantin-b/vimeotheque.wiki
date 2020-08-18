@@ -22,4 +22,4 @@ Resource implementation is done in conjunction with definition from Vimeo API; w
 
 See [Showcase resource](https://github.com/constantin-b/codeflavors-vimeo-video-post-lite/blob/master/includes/libs/vimeo-api/album-resource.class.php) implementation for more details.
 
-To flag a single entry resource (a resource that returns data for only one video), you must override abstract method Resource_Abstract::is_single_entry() in your concrete implementation. 
+To flag a single entry resource (a resource that returns data for only one video), you must override abstract method `Resource_Abstract::is_single_entry()` in your concrete implementation. 
